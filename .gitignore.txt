@@ -1,0 +1,23 @@
+# Exclude original MRI images and segmentation masks
+Dataset/brisc2025/classification_task/
+Dataset/brisc2025/segmentation_task/
+
+# Exclude Jupyter temporary files
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Exclude Python temporary files
+__pycache__/
+*.pyc
+
+# Exclude downloaded ZIP files
+*.zip
+
+# Exclude credentials
+.env
+kaggle.json
+**/kaggle.json
+
+# Exclude operating system files
+Thumbs.db
+.DS_Store
