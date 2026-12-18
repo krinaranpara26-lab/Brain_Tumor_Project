@@ -1,23 +1,70 @@
-# Exclude original MRI images and segmentation masks
-Dataset/brisc2025/classification_task/
-Dataset/brisc2025/segmentation_task/
+# =====================================
+# BRAIN TUMOR PROJECT - GITIGNORE
+# =====================================
 
-# Exclude Jupyter temporary files
+# -------------------------------------
+# 1. Exclude original classification MRI images
+# -------------------------------------
+
+/Dataset/brisc2025/classification_task/**/*.jpg
+/Dataset/brisc2025/classification_task/**/*.jpeg
+/Dataset/brisc2025/classification_task/**/*.png
+
+
+# -------------------------------------
+# 2. Exclude original segmentation images and masks
+# -------------------------------------
+
+/Dataset/brisc2025/segmentation_task/**/*.jpg
+/Dataset/brisc2025/segmentation_task/**/*.jpeg
+/Dataset/brisc2025/segmentation_task/**/*.png
+
+
+# -------------------------------------
+# 3. Ignore Jupyter temporary files
+# -------------------------------------
+
 .ipynb_checkpoints/
 **/.ipynb_checkpoints/
 
-# Exclude Python temporary files
+
+# -------------------------------------
+# 4. Ignore Python temporary files
+# -------------------------------------
+
 __pycache__/
 *.pyc
+*.pyo
 
-# Exclude downloaded ZIP files
+
+# -------------------------------------
+# 5. Ignore downloaded ZIP files
+# -------------------------------------
+
 *.zip
 
-# Exclude credentials
+
+# -------------------------------------
+# 6. Ignore private credentials
+# -------------------------------------
+
 .env
+.env.*
 kaggle.json
 **/kaggle.json
 
-# Exclude operating system files
+
+# -------------------------------------
+# 7. Ignore operating system files
+# -------------------------------------
+
 Thumbs.db
 .DS_Store
+
+
+# -------------------------------------
+# 8. Ignore temporary editor files
+# -------------------------------------
+
+*.tmp
+*.temp
