@@ -1,0 +1,76 @@
+
+BRAIN TUMOR DETECTION, CLASSIFICATION AND
+MRI IMAGE SEGMENTATION USING HYBRID DEEP LEARNING
+
+WEEK 01 - DATA UNDERSTANDING
+
+Dataset: BRISC 2025
+
+=============================================
+
+1. CLASSIFICATION DATASET
+
+Total Classification Images:
+6000
+
+Usable Classification Images:
+6000
+
+Corrupted Classification Images:
+0
+
+
+2. SEGMENTATION DATASET
+
+Total Segmentation MRI Images:
+4793
+
+Total Segmentation Masks:
+4793
+
+Usable Image-Mask Pairs:
+4793
+
+Pairs Requiring Investigation:
+0
+
+Empty Masks Requiring Review:
+0
+
+
+3. PATIENT IDENTIFIER VERIFICATION
+
+Original Patient IDs:
+Not Available in Public Metadata.
+
+Patient-level independence:
+Cannot be independently verified.
+
+
+4. DATASET MANIFEST
+
+Total Manifest Records:
+10793
+
+File paths, patient ID availability, tumor
+types, slice counts and mask paths recorded.
+
+
+5. DATA QUALITY
+
+Classification images checked for readability.
+
+Segmentation image-mask references verified.
+
+Image and mask dimensions checked.
+
+Exclusions and review items recorded separately.
+
+
+6. CONCLUSION
+
+The BRISC 2025 dataset inventory and audit
+have been prepared using the available
+classification and segmentation data.
+
+Original dataset files have not been deleted.

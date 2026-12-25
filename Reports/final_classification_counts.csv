@@ -1,0 +1,9 @@
+split,tumor_type,total_images,usable_images,excluded_images
+test,glioma,254,254,0
+test,meningioma,306,306,0
+test,no_tumor,140,140,0
+test,pituitary,300,300,0
+train,glioma,1147,1147,0
+train,meningioma,1329,1329,0
+train,no_tumor,1067,1067,0
+train,pituitary,1457,1457,0
