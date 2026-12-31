@@ -1,70 +1,56 @@
-# =====================================
-# BRAIN TUMOR PROJECT - GITIGNORE
-# =====================================
 
-# -------------------------------------
-# 1. Exclude original classification MRI images
-# -------------------------------------
+# =============================================
+# BRAIN TUMOR DETECTION PROJECT - GITIGNORE
+# Weeks 01, 02 and 03
+# =============================================
 
-/Dataset/brisc2025/classification_task/**/*.jpg
-/Dataset/brisc2025/classification_task/**/*.jpeg
-/Dataset/brisc2025/classification_task/**/*.png
+# 1. Exclude original classification MRI dataset
+/Dataset/brisc2025/classification_task/
 
-
-# -------------------------------------
 # 2. Exclude original segmentation images and masks
-# -------------------------------------
+/Dataset/brisc2025/segmentation_task/
 
-/Dataset/brisc2025/segmentation_task/**/*.jpg
-/Dataset/brisc2025/segmentation_task/**/*.jpeg
-/Dataset/brisc2025/segmentation_task/**/*.png
+# 3. Exclude processed MRI image datasets (Week 02)
+/Reports/Week_02/Resized_Images/
+/Reports/Week_02/Normalized_Images/
+/Reports/Week_02/Augmented_Images/
 
+# 4. Exclude temporary analysis images (Week 03)
+/Reports/Week_03/Temporary_Images/
+/Reports/Week_03/Temp/
 
-# -------------------------------------
-# 3. Ignore Jupyter temporary files
-# -------------------------------------
-
+# 5. Ignore Jupyter Notebook temporary files
 .ipynb_checkpoints/
 **/.ipynb_checkpoints/
 
-
-# -------------------------------------
-# 4. Ignore Python temporary files
-# -------------------------------------
-
+# 6. Ignore Python temporary files
 __pycache__/
+**/__pycache__/
 *.pyc
 *.pyo
 
+# 7. Ignore Python virtual environments
+.venv/
+venv/
+env/
 
-# -------------------------------------
-# 5. Ignore downloaded ZIP files
-# -------------------------------------
-
+# 8. Ignore downloaded ZIP files
 *.zip
 
-
-# -------------------------------------
-# 6. Ignore private credentials
-# -------------------------------------
-
+# 9. Ignore private credentials and environment files
 .env
 .env.*
 kaggle.json
 **/kaggle.json
 
-
-# -------------------------------------
-# 7. Ignore operating system files
-# -------------------------------------
-
+# 10. Ignore operating system files
 Thumbs.db
 .DS_Store
 
-
-# -------------------------------------
-# 8. Ignore temporary editor files
-# -------------------------------------
-
+# 11. Ignore temporary editor files
 *.tmp
 *.temp
+*.swp
+
+# 12. Ignore log files
+*.log
